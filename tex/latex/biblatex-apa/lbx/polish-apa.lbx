@@ -1,4 +1,4 @@
-\ProvidesFile{polish-apa.lbx}[2023/03/20\space v9.17\space APA biblatex localisation]
+\ProvidesFile{polish-apa.lbx}[2025/08/27\space v9.20\space APA biblatex localisation]
 \InheritBibliographyExtras{polish}
 
 \NewBibliographyString{publication}
@@ -68,12 +68,12 @@
 
 \DeclareBibliographyStrings{%
   inherit          = {polish},
-  jourarticle      = {{artyku≥{}}{art\adddot{}}},
+  jourarticle      = {{artyku≈Ç{}}{art\adddot{}}},
   tothe            = {{do}{do}},
   ofthe            = {{z}{z}},
-  unitednations    = {{Organizacja\space NarodÛw\space Zjednoczonych}{ONZ}},
+  unitednations    = {{Organizacja\space Narod√≥w\space Zjednoczonych}{ONZ}},
   charter          = {{karta}{karta}},
-  article          = {{artyku≥{}}{art\adddot}},
+  article          = {{artyku≈Ç{}}{art\adddot}},
   painting         = {{obraz}{obraz}},
   present          = {{prezent}{prezent}},
   song             = {{piosenka}{piosenka}},
@@ -82,11 +82,11 @@
   photograph       = {{fotografia}{fotografia}},
   photographs      = {{fotografie}{fotografie}},
   powerpoint       = {{prezentacja\space PowerPoint}{prezentacja\space PowerPoint}},
-  lecturenotes     = {{notatki\space z\space wyk≥adu}{notatki\space z\space wyk≥adu}},
+  lecturenotes     = {{notatki\space z\space wyk≈Çadu}{notatki\space z\space wyk≈Çadu}},
   podcast          = {{podcast\space audio}{podcast\space audio}},
   podcastepisode   = {{odcinek\space podcastu\space audio}{odcinek\space podcastu\space audio}},
   interview        = {{wywiad}{wywiad}},
-  speech           = {{wystπpienie}{wystπpienie}},
+  speech           = {{wystƒÖpienie}{wystƒÖpienie}},
   lithograph       = {{litografia}{litogr\adddot}},
   video            = {{wideo}{wideo}},
   film             = {{film}{film}},
@@ -100,27 +100,27 @@
   execproducers    = {{Producenci\space wykonawczy}{Prods\adddot\space wyk\adddot}},
   execdirector     = {{Dyrektor\space wykonawczy}{Dir\adddot\space wyk\adddot}},
   execdirectors    = {{Dyrektorzy\space wykonawczy}{Dirs\adddot\space wyk\adddot}},
-  director         = {{reøyser}{reø\adddot}},
-  directors        = {{reøyserzy}{reø\adddot}},
+  director         = {{re≈ºyser}{re≈º\adddot}},
+  directors        = {{re≈ºyserzy}{re≈º\adddot}},
   writer           = {{autor}{autor}},
   writers          = {{autorzy}{autorzy}},
-  host             = {{prowadzπcy}{prowadzπcy}},
-  hosts            = {{prowadzπcy}{prowadzπcy}},
-  guestexpert      = {{ekspert\space goúcinny}{ekspert\space goúcinny}},
-  guestexperts     = {{eksperci\space goúcinni}{eksperci\space goúcinni}},
+  host             = {{prowadzƒÖcy}{prowadzƒÖcy}},
+  hosts            = {{prowadzƒÖcy}{prowadzƒÖcy}},
+  guestexpert      = {{ekspert\space go≈õcinny}{ekspert\space go≈õcinny}},
+  guestexperts     = {{eksperci\space go≈õcinni}{eksperci\space go≈õcinni}},
   with             = {{z}{z}},
   manunpub         = {{niepublikowany\space manuskrypt}{niepublikowany\space manuskrypt}},
   maninprep        = {{manuskrypt\space w\space przygotowaniu}{manuskrypt\space w\space przygotowaniu}},
-  mansub           = {{manuskrypt\space z≥{}o\z{'}ony\space do\space publikacji}{manuskrypt\space z≥{}o\z{'}ony\space do\space publikacji}},
+  mansub           = {{manuskrypt\space z≈Ço≈ºony\space do\space publikacji}{manuskrypt\space z≈Ço≈ºony\space do\space publikacji}},
   supplement       = {{dodatek}{dod\adddot}},
-  part             = {{czÍúc}{cz\adddot}},
+  part             = {{czƒô≈õƒá}{cz\adddot}},
   revisededition   = {{wydanie\space poprawione}{wyd\adddot\space pop\adddot}},
   commenton        = {{komentarz\space do}{komentarz\space do}},
   page             = {{Strona}{{}s\adddot}},
   pages            = {{Strony}{{}ss\adddot}},
   on               = {{na}{na}},
   retrieved        = {{pobrano}{pobrano}},
-  available        = {{dostÍpne}{dostÍpne}},
+  available        = {{dostƒôpne}{dostƒôpne}},
   from             = {{z}{z}},
   archivedat       = {{zarchiwizowano\space w}{zarchiwizowano\space w}},
   reprintas        = {{przedrukowano\space jako}{przedrukowano\space jako}},
@@ -131,8 +131,8 @@
   mathesis         = {{praca\space magisterska}{praca\space magisterska}},
   phdthesis        = {{praca\space doktorska}{praca\space doktorska}},
   origyear         = {{oryginalna\space praca\space opublikowana}{oryginalna\space praca\space opublikowana}},
-  chair            = {{przewodniczπcy}{przewodniczπcy}},
-  chairs           = {{przewodniczπcy}{przewodniczπcy}},
+  chair            = {{przewodniczƒÖcy}{przewodniczƒÖcy}},
+  chairs           = {{przewodniczƒÖcy}{przewodniczƒÖcy}},
   typevolume       = {{Redaktor\space tomu}{Red\adddot\space tomu}},
   typevolumes      = {{Redaktorzy\space tomu}{Red\adddot\space tomu}},
   typeseries       = {{Redaktor\space serii}{Red\adddot\space serii}},
@@ -156,7 +156,7 @@
 \DeclareBibliographyExtras{%
   \def\urldatecomma{\addcomma\addspace}%
   \protected\def\mkbibdateapalong#1#2#3#4{%
-    % Zgodnie z APA 7, artyku≥y zawierajπ tylko rok
+    % Zgodnie z APA 7, artyku≈Çy zawierajƒÖ tylko rok
     \ifboolexpr{ (test {\ifentrytype{article}}
                   or (test {\ifentrytype{inbook}} and not test {\ifnameundef{editor}}))
                  and not test {\iffieldequalstr{entrysubtype}{nonacademic}} }
@@ -166,26 +166,26 @@
     \iffieldundef{#1}% ROK
       {}%
       {\iffieldbibstring{#1}{\bibncpstring{\thefield{#1}}}{\thefield{#1}}}%
-    \iffieldundef{#2}% PODZIA£ ROKU
+    \iffieldundef{#2}% PODZIA≈Å ROKU
       {}%
       {\iffieldundef{#1}%
         {}%
         {\addcomma\addspace}%
        \iffieldbibstring{#2}{\bibcplstring{\thefield{#2}}}{\thefield{#2}}}%
-    \iffieldundef{#3}% MIESI•C
+    \iffieldundef{#3}% MIESIƒÑC
       {}%
       {\iffieldundef{#1}%
         {}%
         {\addcomma\addspace}%
        \mkbibmonth{\thefield{#3}}}%
-    \iffieldundef{#4}% DZIE—
+    \iffieldundef{#4}% DZIE≈É
       {}%
       {\iffieldundef{#3}%
         {}%
         {\addspace}%
        \stripzeros{\thefield{#4}}}}%
   \protected\def\mkbibdateapalongextra#1#2#3#4{%
-    % Zgodnie z APA 7, artyku≥y zawierajπ tylko rok
+    % Zgodnie z APA 7, artyku≈Çy zawierajƒÖ tylko rok
     \ifboolexpr{ (test {\ifentrytype{article}}
                   or (test {\ifentrytype{inbook}} and not test {\ifnameundef{editor}}))
                  and not test {\iffieldequalstr{entrysubtype}{nonacademic}} }
@@ -195,42 +195,42 @@
     \iffieldundef{#1}% ROK
       {}%
       {\iffieldbibstring{#1}{\bibncpstring{\thefield{#1}}}{\thefield{#1}}\printfield{extradate}}%
-    \iffieldundef{#2}% PODZIA£ ROKU
+    \iffieldundef{#2}% PODZIA≈Å ROKU
       {}%
       {\iffieldundef{#1}%
         {}%
         {\addcomma\addspace}%
        \iffieldbibstring{#2}{\bibcplstring{\thefield{#2}}}{\thefield{#2}}}%
-    \iffieldundef{#3}% MIESI•C
+    \iffieldundef{#3}% MIESIƒÑC
       {}%
       {\iffieldundef{#1}%
         {}%
         {\addcomma\addspace}%
        \mkbibmonth{\thefield{#3}}}%
-    \iffieldundef{#4}% DZIE—
+    \iffieldundef{#4}% DZIE≈É
       {}%
       {\iffieldundef{#3}%
         {}%
         {\addspace}%
        \stripzeros{\thefield{#4}}}}%
   \protected\def\mkbibdateapalongmdy#1#2#3#4{%
-    % Zgodnie z APA 7, artyku≥y zawierajπ tylko rok
+    % Zgodnie z APA 7, artyku≈Çy zawierajƒÖ tylko rok
     \ifboolexpr{ (test {\ifentrytype{article}}
                   or (test {\ifentrytype{inbook}} and not test {\ifnameundef{editor}}))
                  and not test {\iffieldequalstr{entrysubtype}{nonacademic}} }
       {\clearfield{labelmonth}%
        \clearfield{labelday}}
       {}%
-    \iffieldundef{#2}% PODZIA£ ROKU
+    \iffieldundef{#2}% PODZIA≈Å ROKU
       {}%
       {\iffieldundef{#1}%
         {}%
         {\addcomma\addspace}%
        \iffieldbibstring{#2}{\bibcplstring{\thefield{#2}}}{\thefield{#2}}}%
-    \iffieldundef{#3}% MIESI•C
+    \iffieldundef{#3}% MIESIƒÑC
       {}%
       {\mkbibmonth{\thefield{#3}}}%
-    \iffieldundef{#4}% DZIE—
+    \iffieldundef{#4}% DZIE≈É
       {}%
       {\addspace}%
        \stripzeros{\thefield{#4}}%
