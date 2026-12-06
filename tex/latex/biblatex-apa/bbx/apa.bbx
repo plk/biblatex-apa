@@ -203,7 +203,9 @@
        \clearfield{#1day}%
        \clearfield{#1endmonth}%
        \clearfield{#1endday}%
-       \iffieldsequal{#1year}{#1endyear}
+       % Keep a season range ("Summer/Autumn"), which needs the end year
+       \ifboolexpr{ test {\iffieldsequal{#1year}{#1endyear}}
+                   and test {\iffieldundef{#1endyeardivision}} }
          {\clearfield{#1endyear}}
          {}}
       {}%
