@@ -158,7 +158,7 @@
   charter          = {{{}p\~{o}hikiri}{{}p\~{o}hikiri}},
   article          = {{artikkel}{art}},
   painting         = {{maal}{maal}},
-  present          = {{kingitus}{kingitus}},
+  present          = {{praegu}{praegu}},
   song             = {{laul}{laul}},
   album            = {{album}{album}},
   map              = {{kaart}{kaart}},
@@ -309,6 +309,18 @@
   \renewcommand*{\mkdaterangeapalongextra}[1]{%
     \begingroup
     \blx@metadateinfo{#1}%
+    % As per 10.1, Articles only have year, also at the end of a range
+    \ifboolexpr{ (test {\ifentrytype{article}}
+                  or (test {\ifentrytype{inbook}} and not test {\ifnameundef{editor}}))
+                 and not test {\iffieldequalstr{entrysubtype}{nonacademic}} }
+      {\clearfield{#1month}%
+       \clearfield{#1day}%
+       \clearfield{#1endmonth}%
+       \clearfield{#1endday}%
+       \iffieldsequal{#1year}{#1endyear}
+         {\clearfield{#1endyear}}
+         {}}
+      {}%
     \iffieldundef{#1year}{}
       {\printtext[#1date]{%
         \datecircaprint
@@ -326,9 +338,9 @@
                      and (not test {\iffieldsequal{#1year}{#1endyear}}
                      or not test {\iffieldsequal{#1month}{#1endmonth}})}
           {\bibdatedash
-           \iffieldequalstr{#1endyear}% open-ended range?
-             {}
-             {\bibstring{present}}}
+           \iffieldequalstr{#1endyear}{}% open-ended range?
+             {\bibstring{present}}
+             {}}
           {}%
         \iffieldsequal{#1year}{#1endyear}
           {\iffieldsequal{#1month}{#1endmonth}
