@@ -126,24 +126,26 @@
 \NewBibliographyString{wisconsin}
 \NewBibliographyString{wyoming}
 \NewBibliographyString{unpublished}
+\NewBibliographyString{chair}
+\NewBibliographyString{chairs}
 
 \DeclareBibliographyStrings{%
   inherit          = {czech},
-  jourarticle      = {{článek}{čl.}},
-  ofthe            = {{of\space the}{of\space the}},
-  tothe            = {{to\space the}{to\space the}},
-  unitednations    = {{Organizace\space Spojených\space Národů}{O\addot S\adddot N\adddot}},
-  charter          = {{znak}{znak}},
+  jourarticle      = {{článek}{čl\adddot}},
+  ofthe            = {{z}{z}},
+  tothe            = {{k}{k}},
+  unitednations    = {{Organizace\space spojených\space národů}{OSN}},
+  charter          = {{charta}{charta}},
   proposed         = {{navržen}{navržen}},
-  repealed         = {{was repealed in}{repealed}},
-  % execorder        = {{Executive\space Order}{Exec\adddot\space Order}},
-  % senate           = {{Senát}{Senát}},
-  resolution       = {{Rezoluce}{Rez.\adddot}},
-  % houseofrepresentatives = {{House\space of\space Representatives}{H\adddot R\adddot}},
+  repealed         = {{zrušen}{zrušen}},
+  execorder        = {{výkonné\space nařízení}{výk\adddotspace nař\adddot}},
+  senate           = {{Senát}{S\adddot}},
+  resolution       = {{Rezoluce}{Rez\adddot}},
+  houseofrepresentatives = {{Sněmovna\space reprezentantů}{H\adddot R\adddot}},
   report           = {{Zpráva}{Zpr\adddot}},
-  % us               = {{U\adddot S\adddot}{U\adddot S\adddot}},
-  % southcarolina    = {{South\space Carolina}{S\adddot C\adddot}},
-  % constitution     = {{Constitution}{Const\adddot}},
+  us               = {{U\adddot S\adddot}{U\adddot S\adddot}},
+  southcarolina    = {{South\space Carolina}{S\adddot C\adddot}},
+  constitution     = {{Ústava}{Úst\adddot}},
   section          = {{Oddíl}{Odd.}},
   paragraf          = {{Paragraf}{§}},
   amendment        = {{dodatek}{dod\adddot}},
@@ -168,20 +170,20 @@
   tvepisode        = {{epizoda\space televizního\space seriálu}{epizoda\space televizního\space seriálu}},
   manunpub         = {{nepublikovaný\space rukopis}{nepublikovaný\space rukopis}},
   maninprep        = {{připravovaný\space rukopis}{připravovaný\space rukopis}},
-  mansub           = {{rukopis\space v\space přípravě\space k\space publikaci}{rukopis\space v\space přípravě\space k\space publikaci}},
+  mansub           = {{rukopis\space zaslaný\space k\space publikaci}{rukopis\space zaslaný\space k\space publikaci}},
   supplement       = {{dodatek}{dod\adddot}},
   revisededition   = {{Doplněné\space Vydání}{dopl\adddotspace vyd\adddot}},
-  reviewof         = {{recenze}{rec\adddotspace of}},
+  reviewof         = {{recenze}{rec\adddot}},
   page             = {{Strana}{{}s\adddot}},
   pages            = {{Strany}{{}s\adddot}},
   on               = {{na}{na}},
-  retrieved        = {{získaný}{získaný}},
+  retrieved        = {{získáno}{získáno}},
   available        = {{dostupný}{dostupný}},
-  from             = {{od}{od}},
+  from             = {{z}{z}},
   archivedat       = {{archivován\space v}{archivován\space v}},
   with             = {{s}{s}},
-  reprintas        = {{reprinted as}{reprinted as}},
-  reprintfrom      = {{reprinted from}{reprinted from}},
+  reprintas        = {{dotisknuto\space jako}{dotisknuto\space jako}},
+  reprintfrom      = {{dotisknuto\space z}{dotisknuto\space z}},
   commenton        = {{komentář\space k}{komentář\space k}},
   part             = {{část}{č\adddot}},
   paragraph        = {{odstavec}{odst\adddot}},
@@ -198,21 +200,25 @@
   directors        = {{režie}{rež\adddot}},
   writer           = {{scénář}{scénář}},
   writers          = {{scénář}{scénář}},
-  host             = {{hostitel}{hostitel}},
-  hosts            = {{hostitelé}{hostitelé}},
+  host             = {{moderátor}{moderátor}},
+  hosts            = {{moderátoři}{moderátoři}},
   guestexpert      = {{Pozvaný\space Odborník}{Pozvaný\space Odborník}},
   guestexperts     = {{Pozvaní\space Odborníci}{Pozvaní\space Odborníci}},
+  bathesis         = {{Bakalářská\addabbrvspace práce}{Bakalářská\addabbrvspace práce}},
   mathesis         = {{Diplomová\addabbrvspace práce}{Diplomová\addabbrvspace práce}},
-  phdthesis        = {{Doktorská\addabbrvspace práce}{Doktorská\addabbrvspace práce}},
+  phdthesis        = {{Disertační\addabbrvspace práce}{Disertační\addabbrvspace práce}},
   origyear         = {{původně\space vydáno}{původně\space vydáno}},
-  typevolume       = {{Editor\space Vydání}{Ed\adddotspace Vyd\adddot}},
-  typevolumes      = {{Editoři\space Vydání}{Ed\adddotspace Vyd\adddot}},
-  typeseries       = {{Editor\space Ročníku}{Ed\space Roč\adddot}},
-  typeseriess      = {{Editoři\space Ročníku}{Ed\space Roč\adddot}},
-  % typevolseries    = {{Series\space and\space Volume\space Editor}{Series\space\& Vol\adddotspace Ed\adddot}},
-  % typevolseriess   = {{Series\space and\space Volume\space Editors}{Series\space\& Vol\adddotspace Eds\adddot}},
-  annodomini       = {{n\adddot l\adddot}{n\adddot l\adddot}},
-  beforechrist     = {{před\space n\adddot l\adddot}{př\addotspace n\adddot l\adddot}},
+  typevolume       = {{editor\space svazku}{ed\adddotspace sv\adddot}},
+  typevolumes      = {{editoři\space svazku}{ed\adddotspace sv\adddot}},
+  typeseries       = {{editor\space edice}{ed\adddotspace edice}},
+  typeseriess      = {{editoři\space edice}{ed\adddotspace edice}},
+  typevolseries    = {{editor\space edice\space a\space svazku}{ed\adddotspace edice\space a\space sv\adddot}},
+  typevolseriess   = {{editoři\space edice\space a\space svazku}{ed\adddotspace edice\space a\space sv\adddot}},
+  chair            = {{předsedající}{předsedající}},
+  chairs           = {{předsedající}{předsedající}},
+  nodate           = {{nedatováno}{b\adddotspace r\adddot}},
+  annodomini       = {{n\adddotspace l\adddot}{n\adddotspace l\adddot}},
+  beforechrist     = {{př\adddotspace n\adddotspace l\adddot}{př\adddotspace n\adddotspace l\adddot}},
   % commonera        = {{C\adddot E\adddot}{C\adddot E\adddot}},
   % beforecommonera  = {{B\adddot C\adddot E\adddot}{B\adddot C\adddot E\adddot}},
   alabama       = {{Alabama}{{A\adddot L\adddot}}},
@@ -265,7 +271,7 @@
   westvirginia  = {{West Virginia}{{W\adddot V\adddot}}},
   wisconsin     = {{Wisconsin}{{W\adddot I\adddot}}},
   wyoming       = {{Wyoming}{{W\adddot Y\adddot}}},
-  publication   = {{Publication}{Publication}}
+  publication   = {{Publikace}{Publikace}}
 % unpublished   = {{unpublished}{unpublished}}
 }
 
@@ -277,66 +283,142 @@
 % You must use \printdate to get here otherwise it will be ignored
 
 \DeclareBibliographyExtras{%
-  \def\urldatecomma{\addcomma\addspace}%
+  % Dates are typeset day first, e.g. "(2024, 12. září)" and "Získáno
+  % 1. prosince 2026 z", with the name of the month in the genitive after
+  % a day and in the nominative otherwise, e.g. "(2024, září)".
+  \protected\def\mkbibmonthgenitiveapa#1{%
+    \ifcase\number#1\relax
+    \or ledna\or února\or března\or dubna\or května\or června%
+    \or července\or srpna\or září\or října\or listopadu\or prosince%
+    \fi}%
+  \savecommand\mkdaterangeapalongextra
+  \renewcommand*{\mkdaterangeapalongextra}[1]{%
+    \begingroup
+    \blx@metadateinfo{#1}%
+    % As per 10.1, Articles only have year, also at the end of a range
+    \ifboolexpr{ (test {\ifentrytype{article}}
+                  or (test {\ifentrytype{inbook}} and not test {\ifnameundef{editor}}))
+                 and not test {\iffieldequalstr{entrysubtype}{nonacademic}} }
+      {\clearfield{#1month}%
+       \clearfield{#1day}%
+       \clearfield{#1endmonth}%
+       \clearfield{#1endday}%
+       \iffieldsequal{#1year}{#1endyear}
+         {\clearfield{#1endyear}}
+         {}}
+      {}%
+    \iffieldundef{#1year}{}
+      {\printtext[#1date]{%
+        \datecircaprint
+        \ifboolexpr{ test  {\iffieldsequal{#1year}{#1endyear}}
+                     and test {\iffieldsequal{#1month}{#1endmonth}}}
+          {\iffieldundef{#1endday}
+             {\mkbibdateapalongextra{#1year}{#1yeardivision}{#1month}{#1day}}
+             {\mkbibdateapalongextra{#1year}{#1yeardivision}{}{#1day}%
+              \bibdatedash%
+              \mkbibdateapalongextra{}{}{#1month}{#1endday}}}%
+          {\mkbibdateapalongextra{#1year}{#1yeardivision}{#1month}{#1day}}%
+        \dateeraprint{#1year}%
+        \dateuncertainprint%
+        \ifboolexpr{ not test {\iffieldundef{#1endyear}}
+                     and (not test {\iffieldsequal{#1year}{#1endyear}}
+                     or not test {\iffieldsequal{#1month}{#1endmonth}})}
+          {\bibdatedash
+           \iffieldequalstr{#1endyear}{}% open-ended range?
+             {\bibstring{present}}
+             {}}
+          {}%
+        \iffieldsequal{#1year}{#1endyear}
+          {\iffieldsequal{#1month}{#1endmonth}
+            {}
+            {\mkbibdateapalongextra{}{}{#1endmonth}{#1endday}}}
+         {\mkbibdateapalongextra{#1endyear}{#1endyeardivision}{#1endmonth}{#1endday}}%
+       \dateeraprint{#1endyear}%
+       \enddateuncertainprint}%
+  \endgroup}}%
+  \def\urldatecomma{\addspace}%
+  % The long date format of biblatex, which the style uses e.g. for the
+  % event dates of legal references, with the month in the genitive.
+  \protected\def\mkbibdatelong#1#2#3{%
+    \iffieldundef{#3}
+      {}
+      {\mkbibordinal{\thefield{#3}}%
+       \iffieldundef{#2}{}{\addnbspace}}%
+    \iffieldundef{#2}
+      {}
+      {\iffieldundef{#3}
+         {\mkbibmonth{\thefield{#2}}}
+         {\mkbibmonthgenitiveapa{\thefield{#2}}}%
+       \iffieldundef{#1}{}{\space}}%
+    \iffieldbibstring{#1}
+      {\bibstring{\thefield{#1}}}
+      {\dateeraprintpre{#1}\stripzeros{\thefield{#1}}}}%
   \protected\def\mkbibdateapalong#1#2#3#4{%
     % As per 10.1, Articles only have year
-    \ifboolexpr{ test {\ifentrytype{article}}
+    \ifboolexpr{ (test {\ifentrytype{article}}
+                  or (test {\ifentrytype{inbook}} and not test {\ifnameundef{editor}}))
                  and not test {\iffieldequalstr{entrysubtype}{nonacademic}} }
       {\clearfield{labelmonth}%
        \clearfield{labelday}}
       {}%
     \iffieldundef{#1}% YEAR
       {}%
-      {\iffieldbibstring{#1}{\biblcstring{\thefield{#1}}}{\thefield{#1}}}%
+      {\iffieldbibstring{#1}{\biblcstring{\thefield{#1}}}{\thefield{#1}}%
+       \ifboolexpr{test {\iffieldundef{#4}} and test {\iffieldundef{#3}}}
+         {}
+         {\addcomma\addspace}}%
     \iffieldundef{#2}% YEARDIVISION
       {}%
       {\iffieldundef{#1}%
         {}%
         {\addcomma\addspace}%
-       \iffieldbibstring{#2}{\bibcplstring{\thefield{#2}}}{\thefield{#2}}}%
-    \iffieldundef{#3}% MONTH
-      {}%
-      {\iffieldundef{#1}%
-        {}%
-        {\addcomma\addspace}%
-       \mkbibmonth{\thefield{#3}}}%
+       \iffieldbibstring{#2}{\bibstring{\thefield{#2}}}{\thefield{#2}}}%
     \iffieldundef{#4}% DAY
       {}%
-      {\iffieldundef{#3}%
-        {}%
-        {\addspace}%
-       \stripzeros{\thefield{#4}}}}%
+      {\mkbibordinal{\thefield{#4}}%
+       \iffieldundef{#3}
+         {}
+         {\addnbspace}}%
+    \iffieldundef{#3}% MONTH
+      {}%
+      {\iffieldundef{#4}
+         {\mkbibmonth{\thefield{#3}}}
+         {\mkbibmonthgenitiveapa{\thefield{#3}}}}}%
   \protected\def\mkbibdateapalongextra#1#2#3#4{%
     % As per 10.1, Articles only have year
-    \ifboolexpr{ test {\ifentrytype{article}}
+    \ifboolexpr{ (test {\ifentrytype{article}}
+                  or (test {\ifentrytype{inbook}} and not test {\ifnameundef{editor}}))
                  and not test {\iffieldequalstr{entrysubtype}{nonacademic}} }
       {\clearfield{labelmonth}%
        \clearfield{labelday}}
       {}%
     \iffieldundef{#1}% YEAR
       {}%
-      {\iffieldbibstring{#1}{\biblcstring{\thefield{#1}}}{\thefield{#1}}\printfield{extradate}}%
+      {\iffieldbibstring{#1}{\biblcstring{\thefield{#1}}}{\thefield{#1}}\printfield{extradate}%
+       \ifboolexpr{test {\iffieldundef{#4}} and test {\iffieldundef{#3}}}
+         {}
+         {\addcomma\addspace}}%
     \iffieldundef{#2}% YEARDIVISION
       {}%
       {\iffieldundef{#1}%
         {}%
         {\addcomma\addspace}%
-       \iffieldbibstring{#2}{\bibcplstring{\thefield{#2}}}{\thefield{#2}}}%
-    \iffieldundef{#3}% MONTH
-      {}%
-      {\iffieldundef{#1}%
-        {}%
-        {\addcomma\addspace}%
-       \mkbibmonth{\thefield{#3}}}%
+       \iffieldbibstring{#2}{\bibstring{\thefield{#2}}}{\thefield{#2}}}%
     \iffieldundef{#4}% DAY
       {}%
-      {\iffieldundef{#3}%
-        {}%
-        {\addspace}%
-       \stripzeros{\thefield{#4}}}}%
+      {\mkbibordinal{\thefield{#4}}%
+       \iffieldundef{#3}
+         {}
+         {\addnbspace}}%
+    \iffieldundef{#3}% MONTH
+      {}%
+      {\iffieldundef{#4}
+         {\mkbibmonth{\thefield{#3}}}
+         {\mkbibmonthgenitiveapa{\thefield{#3}}}}}%
   \protected\def\mkbibdateapalongmdy#1#2#3#4{%
     % As per 10.1, Articles only have year
-    \ifboolexpr{ test {\ifentrytype{article}}
+    \ifboolexpr{ (test {\ifentrytype{article}}
+                  or (test {\ifentrytype{inbook}} and not test {\ifnameundef{editor}}))
                  and not test {\iffieldequalstr{entrysubtype}{nonacademic}} }
       {\clearfield{labelmonth}%
        \clearfield{labelday}}
@@ -346,23 +428,28 @@
       {\iffieldundef{#1}%
         {}%
         {\addcomma\addspace}%
-       \iffieldbibstring{#2}{\bibcplstring{\thefield{#2}}}{\thefield{#2}}}%
-    \iffieldundef{#3}% MONTH
-      {}%
-      {\mkbibmonth{\thefield{#3}}}%
+       \iffieldbibstring{#2}{\bibstring{\thefield{#2}}}{\thefield{#2}}}%
     \iffieldundef{#4}% DAY
       {}%
-      {\addspace}%
-    \stripzeros{\thefield{#4}}%
+      {\mkbibordinal{\thefield{#4}}%
+       \iffieldundef{#3}
+         {}
+         {\addnbspace}}%
+    \iffieldundef{#3}% MONTH
+      {}%
+      {\iffieldundef{#4}
+         {\mkbibmonth{\thefield{#3}}}
+         {\mkbibmonthgenitiveapa{\thefield{#3}}}}%
     \iffieldundef{#1}% YEAR
       {}%
-      {\iffieldundef{#4}%
-        {\iffieldundef{#3}%
-          {}%
-          {\addspace}}%
-        {\addcomma\addspace}%
+      {\ifboolexpr{test {\iffieldundef{#4}} and test {\iffieldundef{#3}}}
+         {}
+         {\addspace}%
        \iffieldbibstring{#1}{\biblcstring{\thefield{#1}}}{\thefield{#1}}}}}
 
+\UndeclareBibliographyExtras{%
+  \restorecommand\mkdaterangeapalongextra
+}
 %
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
