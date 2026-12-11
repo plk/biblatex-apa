@@ -321,10 +321,12 @@
 
 % No serial comma in Basque ("A, B & C"). Set in the extras rather than
 % with \ExecuteBibliographyOptions{apaserialcomma=false} so that it
-% applies only to Basque text and is reset when switching language
+% applies only to Basque text. Switching to another language restores the
+% apaserialcomma option
 \UndeclareBibliographyExtras{%
-  \toggletrue{apablx@serialcomma}%
-}
+  \iftoggle{apablx@serialcommaopt}
+    {\toggletrue{apablx@serialcomma}}
+    {\togglefalse{apablx@serialcomma}}}
 
 
 \endinput
