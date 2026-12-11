@@ -1,0 +1,330 @@
+\ProvidesFile{basque-apa.lbx}[2026/12/05\space v9.21\space APA biblatex localisation]
+\InheritBibliographyExtras{basque}
+
+\setcounter{smartand}{0} % Turn off "smart and" or ampersands will all be replaced
+
+\NewBibliographyString{publication}
+\NewBibliographyString{jourarticle}
+\NewBibliographyString{revisededition}
+\NewBibliographyString{chair}
+\NewBibliographyString{chairs}
+\NewBibliographyString{typevolume}
+\NewBibliographyString{typevolumes}
+\NewBibliographyString{typeseries}
+\NewBibliographyString{typeseriess}
+\NewBibliographyString{typevolseries}
+\NewBibliographyString{typevolseriess}
+\NewBibliographyString{on}
+\NewBibliographyString{retrieved}
+\NewBibliographyString{available}
+\NewBibliographyString{from}
+\NewBibliographyString{archivedat}
+\NewBibliographyString{origyear}
+\NewBibliographyString{reviewof}
+\NewBibliographyString{with}
+\NewBibliographyString{supplement}
+\NewBibliographyString{commenton}
+\NewBibliographyString{manunpub}
+\NewBibliographyString{maninprep}
+\NewBibliographyString{mansub}
+\NewBibliographyString{producer}
+\NewBibliographyString{producers}
+\NewBibliographyString{execproducer}
+\NewBibliographyString{execproducers}
+\NewBibliographyString{execdirector}
+\NewBibliographyString{execdirectors}
+\NewBibliographyString{director}
+\NewBibliographyString{directors}
+\NewBibliographyString{writer}
+\NewBibliographyString{writers}
+\NewBibliographyString{host}
+\NewBibliographyString{hosts}
+\NewBibliographyString{guestexpert}
+\NewBibliographyString{guestexperts}
+\NewBibliographyString{narrator}
+\NewBibliographyString{narrators}
+\NewBibliographyString{film}
+\NewBibliographyString{tvseries}
+\NewBibliographyString{tvepisode}
+\NewBibliographyString{video}
+\NewBibliographyString{song}
+\NewBibliographyString{album}
+\NewBibliographyString{podcast}
+\NewBibliographyString{podcastepisode}
+\NewBibliographyString{interview}
+\NewBibliographyString{speech}
+\NewBibliographyString{lithograph}
+\NewBibliographyString{map}
+\NewBibliographyString{lecturenotes}
+\NewBibliographyString{powerpoint}
+\NewBibliographyString{photograph}
+\NewBibliographyString{photographs}
+\NewBibliographyString{present}
+\NewBibliographyString{painting}
+\NewBibliographyString{article}
+\NewBibliographyString{unitednations}
+\NewBibliographyString{charter}
+\NewBibliographyString{ofthe}
+\NewBibliographyString{tothe}
+\NewBibliographyString{unpublished}
+% US legal materials (APA 11)
+\NewBibliographyString{proposed}
+\NewBibliographyString{repealed}
+\NewBibliographyString{execorder}
+\NewBibliographyString{senate}
+\NewBibliographyString{resolution}
+\NewBibliographyString{houseofrepresentatives}
+\NewBibliographyString{report}
+\NewBibliographyString{us}
+\NewBibliographyString{southcarolina}
+\NewBibliographyString{constitution}
+\NewBibliographyString{amendment}
+
+% Era strings (annodomini, beforechrist, commonera, beforecommonera),
+% months, page(s), in, edition etc. are inherited from
+% biblatex's basque.lbx
+\DeclareBibliographyStrings{%
+  inherit          = {basque},
+  jourarticle      = {{artikulua}{artikulua}},
+  tothe            = {{honena\addcolon}{honena\addcolon}},
+  ofthe            = {{honena\addcolon}{honena\addcolon}},
+  unitednations    = {{Nazio\space Batuen\space Erakundea}{NBE}},
+  charter          = {{gutuna}{gutuna}},
+  proposed         = {{proposatua}{proposatua}},
+  repealed         = {{indargabetua}{indargabetua}},
+  execorder        = {{Agindu\space Exekutiboa}{Agindu\space Exek\adddot}},
+  senate           = {{Senatua}{S\adddot}},
+  resolution       = {{Ebazpena}{Ebaz\adddot}},
+  houseofrepresentatives = {{Ordezkarien\space Ganbera}{O\adddot G\adddot}},
+  report           = {{Txostena}{Txost\adddot}},
+  us               = {{AEB}{AEB}},
+  southcarolina    = {{Hego\space Carolina}{H\adddot C\adddot}},
+  constitution     = {{Konstituzioa}{Konst\adddot}},
+  amendment        = {{zuzenketa}{zuzenk\adddot}},
+  article          = {{artikulua}{art\adddot}},
+  painting         = {{margolana}{margolana}},
+  present          = {{gaur\space egun}{gaur\space egun}},
+  song             = {{abestia}{abestia}},
+  album            = {{albuma}{albuma}},
+  map              = {{mapa}{mapa}},
+  photograph       = {{argazkia}{argazkia}},
+  photographs      = {{argazkiak}{argazkiak}},
+  powerpoint       = {{PowerPoint\space aurkezpena}{PowerPoint\space aurkezpena}},
+  lecturenotes     = {{apunteak}{apunteak}},
+  podcast          = {{audio-podcasta}{audio-podcasta}},
+  podcastepisode   = {{audio-podcastaren\space atala}{audio-podcastaren\space atala}},
+  interview        = {{elkarrizketa}{elkarrizketa}},
+  speech           = {{audio-grabazioa}{audio-grabazioa}},
+  lithograph       = {{litografia}{litogr\adddot}},
+  video            = {{bideoa}{bideoa}},
+  film             = {{filma}{filma}},
+  tvseries         = {{telesaila}{telesaila}},
+  tvepisode        = {{telesailaren\space atala}{telesailaren\space atala}},
+  narrator         = {{narratzailea}{narr\adddot}},
+  narrators        = {{narratzaileak}{narr\adddot}},
+  producer         = {{ekoizlea}{ekoizlea}},
+  producers        = {{ekoizleak}{ekoizleak}},
+  execproducer     = {{ekoizle\space exekutiboa}{ekoizle\space exek\adddot}},
+  execproducers    = {{ekoizle\space exekutiboak}{ekoizle\space exek\adddot}},
+  execdirector     = {{zuzendari\space exekutiboa}{zuz\adddotspace exek\adddot}},
+  execdirectors    = {{zuzendari\space exekutiboak}{zuz\adddotspace exek\adddot}},
+  director         = {{zuzendaria}{zuz\adddot}},
+  directors        = {{zuzendariak}{zuz\adddot}},
+  writer           = {{gidoilaria}{gidoilaria}},
+  writers          = {{gidoilariak}{gidoilariak}},
+  host             = {{aurkezlea}{aurkezlea}},
+  hosts            = {{aurkezleak}{aurkezleak}},
+  guestexpert      = {{aditu\space gonbidatua}{aditu\space gonbidatua}},
+  guestexperts     = {{aditu\space gonbidatuak}{aditu\space gonbidatuak}},
+  with             = {{lankidetzan\addcolon}{lankidetzan\addcolon}},
+  manunpub         = {{argitaratu\space gabeko\space eskuizkribua}{argitaratu\space gabeko\space eskuizkribua}},
+  maninprep        = {{prestatzen\space ari\space den\space eskuizkribua}{prestatzen\space ari\space den\space eskuizkribua}},
+  mansub           = {{argitaratzeko\space bidalitako\space eskuizkribua}{argitaratzeko\space bidalitako\space eskuizkribua}},
+  supplement       = {{gehigarria}{gehig\adddot}},
+  part             = {{zatia}{zat\adddot}},
+  revisededition   = {{edizio\space berrikusia}{ed\adddotspace berrik\adddot}},
+  commenton        = {{iruzkina\addcolon}{iruzkina\addcolon}},
+  reviewof         = {{erreseina\addcolon}{erreseina\addcolon}},
+  on               = {{non\addcolon}{non\addcolon}},
+  in               = {{non\addcolon}{non\addcolon}},
+  retrieved        = {{kontsulta-data\addcolon}{kontsulta-data\addcolon}},
+  available        = {{eskuragarri}{eskuragarri}},
+  from             = {{helbidea\addcolon}{helbidea\addcolon}},
+  archivedat       = {{artxibatuta\addcolon}{artxibatuta\addcolon}},
+  paragraph        = {{paragrafoa}{par\adddot}},
+  paragraphs       = {{paragrafoak}{par\adddot}},
+  origyear         = {{jatorrizko\space argitalpena\addcolon}{jatorrizko\space argitalpena\addcolon}},
+  chair            = {{koordinatzailea}{koord\adddot}},
+  chairs           = {{koordinatzaileak}{koord\adddot}},
+  typevolume       = {{liburukiaren\space editorea}{lib\adddotspace ed\adddot}},
+  typevolumes      = {{liburukiaren\space editoreak}{lib\adddotspace ed\adddot}},
+  typeseries       = {{seriearen\space editorea}{serie\space ed\adddot}},
+  typeseriess      = {{seriearen\space editoreak}{serie\space ed\adddot}},
+  typevolseries    = {{seriearen\space eta\space liburukiaren\space editorea}{serie\space eta\space lib\adddotspace ed\adddot}},
+  typevolseriess   = {{seriearen\space eta\space liburukiaren\space editoreak}{serie\space eta\space lib\adddotspace ed\adddot}},
+  publication      = {{argitalpen}{argitalpen}},
+  unpublished      = {{argitaratu\space gabeko}{argitaratu\space gabeko}},
+  % Overrides of biblatex's basque.lbx to fit APA usage
+  nodate           = {{datarik\space gabe}{d\adddot g\adddot}},
+  number           = {{zenbakia}{zk\adddot}},
+  phdthesis        = {{doktorego-tesia}{doktorego-tesia}},
+  mathesis         = {{master-tesia}{master-tesia}},
+  % Month abbreviations (basque.lbx uses ap., ek., uz., ir., az.)
+  january          = {{urtarrila}{urt\adddot}},
+  february         = {{otsaila}{ots\adddot}},
+  march            = {{martxoa}{mar\adddot}},
+  april            = {{apirila}{api\adddot}},
+  may              = {{maiatza}{mai\adddot}},
+  june             = {{ekaina}{eka\adddot}},
+  july             = {{uztaila}{uzt\adddot}},
+  august           = {{abuztua}{abu\adddot}},
+  september        = {{iraila}{ira\adddot}},
+  october          = {{urria}{urr\adddot}},
+  november         = {{azaroa}{aza\adddot}},
+  december         = {{abendua}{abe\adddot}},
+  genjanuary       = {{urtarrilaren}{urt\adddot}},
+  genfebruary      = {{otsailaren}{ots\adddot}},
+  genmarch         = {{martxoaren}{mar\adddot}},
+  genapril         = {{apirilaren}{api\adddot}},
+  genmay           = {{maiatzaren}{mai\adddot}},
+  genjune          = {{ekainaren}{eka\adddot}},
+  genjuly          = {{uztailaren}{uzt\adddot}},
+  genaugust        = {{abuztuaren}{abu\adddot}},
+  genseptember     = {{irailaren}{ira\adddot}},
+  genoctober       = {{urriaren}{urr\adddot}},
+  gennovember      = {{azaroaren}{aza\adddot}},
+  gendecember      = {{abenduaren}{abe\adddot}}
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Basque day of month: 15 -> 15a (hamabosta). Days ending in a vowel
+% /a/ when spoken (11 hamaika, 31 hogeita hamaika) take no suffix.
+% Same rule as biblatex's basque.lbx \mkbibdatelong.
+\protected\gdef\lbx@basqueapa@day#1{%
+  \stripzeros{#1}%
+  \ifcase\numexpr#1\relax
+    \or a\or a\or a\or a\or a\or a\or a\or a\or a\or a%  1-10
+    \or \or a\or a\or a\or a\or a\or a\or a\or a\or a%  11-20
+    \or a\or a\or a\or a\or a\or a\or a\or a\or a\or a% 21-30
+    \or% 31
+  \fi}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Basque year suffix before a month/year division: 2020ko, 2021eko.
+% Same rule as biblatex's basque.lbx \mkbibdatelong: "-eko" when the
+% spoken year ends in a consonant (bat, bost, hamar, hamabost, ehun).
+\protected\gdef\lbx@basqueapa@yearsuffix#1{%
+  \ifnumequal{#1}{0}
+    {ko}% zero
+    {\ifnumequal{\lbx@lbx@basque@truncmod{#1}{100}}{0}
+       {\ifnumequal{\lbx@lbx@basque@truncmod{#1}{1000}}{0}
+          {ko}% mila, bi mila, ...
+          {eko}}% ehun, berrehun, ..., bederatziehun
+       {\edef\lbx@basqueapa@yearmodtwenty{%
+          \lbx@lbx@basque@truncmod{\lbx@lbx@basque@truncmod{#1}{100}}{20}}%
+        \ifboolexpr{
+          test {\ifnumequal{\lbx@basqueapa@yearmodtwenty}{1}}% 1, 21, 41, 61, 81
+          or test {\ifnumequal{\lbx@basqueapa@yearmodtwenty}{5}}% 5, 25, 45, 65, 85
+          or test {\ifnumequal{\lbx@basqueapa@yearmodtwenty}{10}}% 10, 30, 50, 70, 90
+          or test {\ifnumequal{\lbx@basqueapa@yearmodtwenty}{15}}% 15, 35, 55, 75, 95
+        }
+          {eko}
+          {ko}}}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Pure dates (year + month/day) use the Basque year declension
+% instead of the APA comma:
+%   2020
+%   2020ko uztaila
+%   2020ko uztailaren 16a
+%   2021eko uztailaren 1a
+% Otherwise the APA comma is kept:
+%   2020, udaberria              (year division, lowercase)
+%   2020a, uztailaren 16a        (with extradate: "2020ako" would be
+%                                 wrong)
+% The month is in the genitive (uztailaren) only when a day follows.
+% You must use \print*date to get here otherwise it will be ignored
+
+\DeclareBibliographyExtras{%
+  \togglefalse{apablx@serialcomma}%
+  % APA uses an en dash for ranges (basque.lbx uses a hyphen).
+  % \bibdatedash defaults to \bibrangedash so this covers dates too
+  \protected\def\bibrangedash{\textendash\penalty\hyphenpenalty}%
+  \protected\def\bibdatedash{\bibrangedash}%
+  % "kontsulta-data: 2020ko uztailaren 16a. Helbidea: <URL>"
+  \def\urldatecomma{\addperiod\space}%
+  \protected\def\mkbibdateapalong#1#2#3#4{%
+    % As per 10.1, Articles only have year
+    \ifboolexpr{ (test {\ifentrytype{article}}
+                  or (test {\ifentrytype{inbook}} and not test {\ifnameundef{editor}}))
+                 and not test {\iffieldequalstr{entrysubtype}{nonacademic}} }
+      {\clearfield{labelmonth}%
+       \clearfield{labelday}}
+      {}%
+    \iffieldundef{#1}% YEAR
+      {}%
+      {\iffieldbibstring{#1}{\bibncpstring{\thefield{#1}}}{\thefield{#1}}}%
+    \lbx@basqueapa@mdpart{#1}{#2}{#3}{#4}{0}}%
+  \protected\def\mkbibdateapalongextra#1#2#3#4{%
+    % As per 10.1, Articles only have year
+    \ifboolexpr{ (test {\ifentrytype{article}}
+                  or (test {\ifentrytype{inbook}} and not test {\ifnameundef{editor}}))
+                 and not test {\iffieldequalstr{entrysubtype}{nonacademic}} }
+      {\clearfield{labelmonth}%
+       \clearfield{labelday}}
+      {}%
+    \iffieldundef{#1}% YEAR
+      {}%
+      {\iffieldbibstring{#1}{\bibncpstring{\thefield{#1}}}{\thefield{#1}}\printfield{extradate}}%
+    \iffieldundef{extradate}
+      {\lbx@basqueapa@mdpart{#1}{#2}{#3}{#4}{0}}%
+      {\lbx@basqueapa@mdpart{#1}{#2}{#3}{#4}{1}}}%
+  % Basque has the same order for "legal"/URL dates as for other
+  % dates so there is no separate month-day-year form
+  \protected\def\mkbibdateapalongmdy#1#2#3#4{%
+    \iffieldundef{#1}% YEAR
+      {}%
+      {\iffieldbibstring{#1}{\bibncpstring{\thefield{#1}}}{\thefield{#1}}}%
+    \lbx@basqueapa@mdpart{#1}{#2}{#3}{#4}{0}}%
+  % Separator between year and month/year division: "ko"/"eko"
+  % declension, or a comma for bibstring years and when #2 is 1
+  \protected\def\lbx@basqueapa@yearsep#1#2{%
+    \ifboolexpr{ test {\ifnumequal{#2}{1}} or test {\iffieldbibstring{#1}} }
+      {\addcomma\addspace}%
+      {\lbx@basqueapa@yearsuffix{\thefield{#1}}\addspace}}%
+  % Year division, month and day parts, shared by the above
+  \protected\def\lbx@basqueapa@mdpart#1#2#3#4#5{%
+    \iffieldundef{#2}% YEARDIVISION
+      {}%
+      {\iffieldundef{#1}%
+        {}%
+        {\addcomma\addspace}%
+       \iffieldbibstring{#2}{\biblstring{\thefield{#2}}}{\thefield{#2}}}%
+    \iffieldundef{#3}% MONTH
+      {}%
+      {\iffieldundef{#1}%
+        {}%
+        {\lbx@basqueapa@yearsep{#1}{#5}}%
+       \iffieldundef{#4}%
+         {\mkbibmonth{\thefield{#3}}}%
+         {\lbx@basque@mkbibmonthgen{\thefield{#3}}}}%
+    \iffieldundef{#4}% DAY
+      {}%
+      {\iffieldundef{#3}%
+        {}%
+        {\addspace}%
+       \lbx@basqueapa@day{\thefield{#4}}}}%
+}
+
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% No serial comma in Basque ("A, B & C"). Set in the extras rather than
+% with \ExecuteBibliographyOptions{apaserialcomma=false} so that it
+% applies only to Basque text and is reset when switching language
+\UndeclareBibliographyExtras{%
+  \toggletrue{apablx@serialcomma}%
+}
+
+
+\endinput
