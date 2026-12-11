@@ -742,7 +742,7 @@
   \ifthenelse{\value{listcount}>\maxprtauth}
     {}
     {\ifthenelse{\value{liststop}>2}
-       {\finalandcomma\addspace\&\space}
+       {\apablx@finalandcomma\addspace\&\space}
        {\addspace\&\space}}}
 
 
@@ -1044,6 +1044,12 @@
   \ifstrequal{#1}{true}
     {\toggletrue{apablx@serialcomma}\toggletrue{apablx@serialcommaopt}}
     {\togglefalse{apablx@serialcomma}\togglefalse{apablx@serialcommaopt}}}
+
+% The language's comma before the final "&" (\finalandcomma), only if the
+% serial comma is on. This leaves languages whose \finalandcomma is empty
+% unchanged and lets apaserialcomma=false remove it in English
+\newcommand*{\apablx@finalandcomma}{%
+  \iftoggle{apablx@serialcomma}{\finalandcomma}{}}
 
 \newcommand*{\apablx@ifrevnameappcomma}{%
   \iftoggle{apablx@wantcomma}
