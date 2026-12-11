@@ -1032,13 +1032,18 @@
     test \ifmorenames
     }}
 
+% apablx@serialcommaopt keeps the user's option so that localisations
+% without a serial comma can turn it off in their extras and restore it
+% in \UndeclareBibliographyExtras
 \newtoggle{apablx@serialcomma}
 \toggletrue{apablx@serialcomma}
+\newtoggle{apablx@serialcommaopt}
+\toggletrue{apablx@serialcommaopt}
 
 \DeclareBibliographyOption{apaserialcomma}[true]{%
   \ifstrequal{#1}{true}
-    {\toggletrue{apablx@serialcomma}}
-    {\togglefalse{apablx@serialcomma}}}
+    {\toggletrue{apablx@serialcomma}\toggletrue{apablx@serialcommaopt}}
+    {\togglefalse{apablx@serialcomma}\togglefalse{apablx@serialcommaopt}}}
 
 \newcommand*{\apablx@ifrevnameappcomma}{%
   \iftoggle{apablx@wantcomma}

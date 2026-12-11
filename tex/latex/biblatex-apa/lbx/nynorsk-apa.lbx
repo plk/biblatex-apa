@@ -153,6 +153,7 @@
 % You must use \printdate to get here otherwise it will be ignored
 
 \DeclareBibliographyExtras{%
+  \togglefalse{apablx@serialcomma}% No serial comma
   \def\urldatecomma{\addcomma\addspace}%
   \protected\def\mkbibdateapalong#1#2#3#4{%
     % As per 10.1, Articles only have year
@@ -249,8 +250,12 @@
 %
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-% No serial comma
-\ExecuteBibliographyOptions{apaserialcomma=false}
+% No serial comma in this language only: restore the apaserialcomma
+% option when switching to another language
+\UndeclareBibliographyExtras{%
+  \iftoggle{apablx@serialcommaopt}
+    {\toggletrue{apablx@serialcomma}}
+    {\togglefalse{apablx@serialcomma}}}
 
 
 \endinput

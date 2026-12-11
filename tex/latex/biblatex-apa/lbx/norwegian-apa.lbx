@@ -1,5 +1,6 @@
 \ProvidesFile{norwegian-apa.lbx}[2026/12/05\space v9.21\space APA biblatex localisation]
-\InheritBibliographyExtras{norwegian}
+% biblatex merged norwegian.lbx into norsk.lbx (Norwegian Bokmål)
+\InheritBibliographyExtras{norsk}
 
 \NewBibliographyString{publication}
 \NewBibliographyString{revisededition}
@@ -66,7 +67,7 @@
 \NewBibliographyString{unpublished}
 
 \DeclareBibliographyStrings{%
-  inherit          = {norwegian},
+  inherit          = {norsk},
 %  jourarticle      = {{article}{article}},%FIXME
 %  tothe            = {{to\space the}{to\space the}},%FIXME
 %  ofthe            = {{of\space the}{of\space the}},%FIXME
@@ -152,6 +153,7 @@
 % You must use \printdate to get here otherwise it will be ignored
 
 \DeclareBibliographyExtras{%
+  \togglefalse{apablx@serialcomma}% No serial comma
   \def\urldatecomma{\addcomma\addspace}%
   \protected\def\mkbibdateapalong#1#2#3#4{%
     % As per 10.1, Articles only have year
@@ -245,8 +247,12 @@
         {\addspace}%
        \iffieldbibstring{#1}{\bibncpstring{\thefield{#1}}}{\thefield{#1}}}}}
 
-% No serial comma
-\ExecuteBibliographyOptions{apaserialcomma=false}
+% No serial comma in this language only: restore the apaserialcomma
+% option when switching to another language
+\UndeclareBibliographyExtras{%
+  \iftoggle{apablx@serialcommaopt}
+    {\toggletrue{apablx@serialcomma}}
+    {\togglefalse{apablx@serialcomma}}}
 
 %
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
